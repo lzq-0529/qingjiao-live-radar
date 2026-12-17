@@ -160,12 +160,14 @@ a { color: var(--text); text-decoration: none; transition: color 0.14s ease, bor
 .nav-links {
   display: flex; align-items: center; gap: 2px;
   overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none;
-  padding: 2px 0;
+  padding: 2px 18px 2px 0;
+  -webkit-mask-image: linear-gradient(to right, #000 92%, transparent);
+  mask-image: linear-gradient(to right, #000 92%, transparent);
 }
 .nav-links::-webkit-scrollbar { display: none; }
 .nav-links a {
-  color: var(--muted); padding: 6px 9px; border-radius: 7px;
-  font-size: 12.5px; font-weight: 500; white-space: nowrap; position: relative;
+  color: var(--muted); padding: 5px 8px; border-radius: 7px;
+  font-size: 12px; font-weight: 500; white-space: nowrap; position: relative;
 }
 .nav-links a:hover { color: var(--text); background: var(--surface-2); }
 .nav-links a.active {
@@ -664,7 +666,7 @@ footer {
     <section class="hero">
       <div class="hero-top">
         <div>
-          <div class="breadcrumb"><span>TERMINAL // OVERVIEW</span><span>·</span><span>SYNCED 2026-12-17 03:54 UTC</span></div>
+          <div class="breadcrumb"><span>TERMINAL // OVERVIEW</span><span>·</span><span>SYNCED 2026-12-17 03:59 UTC</span></div>
           <h1>Live Public Intelligence Terminal</h1>
           <p>Real-time US federal &amp; global signal dashboards across CISA Zero-Day CVEs, FDA recalls, USGS earthquakes, NOAA geomagnetic storms, US National Debt, Federal Register rules, ClinicalTrials.gov, GovCon awards, and 2026 AI API pricing.</p>
         </div>
@@ -964,7 +966,7 @@ footer {
       <a href="https://text.qingjiaolab.com/" target="_blank" rel="noopener">Text</a>
       <a href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">Tools</a>
       <a href="https://dev.qingjiaolab.com/" target="_blank" rel="noopener">Dev</a>
-      <span class="mono">Synced 2026-12-17 03:54 UTC</span>
+      <span class="mono">Synced 2026-12-17 03:59 UTC</span>
       <a href="/sitemap.xml">Sitemap</a>
     </div>
   </div>

@@ -160,12 +160,14 @@ a { color: var(--text); text-decoration: none; transition: color 0.14s ease, bor
 .nav-links {
   display: flex; align-items: center; gap: 2px;
   overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none;
-  padding: 2px 0;
+  padding: 2px 18px 2px 0;
+  -webkit-mask-image: linear-gradient(to right, #000 92%, transparent);
+  mask-image: linear-gradient(to right, #000 92%, transparent);
 }
 .nav-links::-webkit-scrollbar { display: none; }
 .nav-links a {
-  color: var(--muted); padding: 6px 9px; border-radius: 7px;
-  font-size: 12.5px; font-weight: 500; white-space: nowrap; position: relative;
+  color: var(--muted); padding: 5px 8px; border-radius: 7px;
+  font-size: 12px; font-weight: 500; white-space: nowrap; position: relative;
 }
 .nav-links a:hover { color: var(--text); background: var(--surface-2); }
 .nav-links a.active {
@@ -668,7 +670,7 @@ footer {
       <div class="meta-row">
         <span class="pill pill-green pill-mono">● 30D VOLUME: $529.54B</span>
         <span class="pill pill-amber pill-mono">18 AWARDS ≥ $10B</span>
-        <span class="pill pill-mono">SYNCED 2026-12-17 03:54 UTC</span>
+        <span class="pill pill-mono">SYNCED 2026-12-17 03:59 UTC</span>
       </div>
     </section>
     <div class="sub-telemetry">
@@ -745,7 +747,7 @@ footer {
       <a href="https://text.qingjiaolab.com/" target="_blank" rel="noopener">Text</a>
       <a href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">Tools</a>
       <a href="https://dev.qingjiaolab.com/" target="_blank" rel="noopener">Dev</a>
-      <span class="mono">Synced 2026-12-17 03:54 UTC</span>
+      <span class="mono">Synced 2026-12-17 03:59 UTC</span>
       <a href="/sitemap.xml">Sitemap</a>
     </div>
   </div>
