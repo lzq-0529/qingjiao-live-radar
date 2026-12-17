@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://radar.qingjiaolab.com/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://radar.qingjiaolab.com/cve/CVE-2026-151754/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://radar.qingjiaolab.com/cve/CVE-2026-154269/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://radar.qingjiaolab.com/cve/CVE-2026-133146/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://radar.qingjiaolab.com/cve/CVE-2022-32793/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://radar.qingjiaolab.com/cve/CVE-2022-26771/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://radar.qingjiaolab.com/cve/CVE-2024-3157/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
@@ -58,9 +61,6 @@
   <url><loc>https://radar.qingjiaolab.com/cve/CVE-2026-133323/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://radar.qingjiaolab.com/cve/CVE-2026-132224/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://radar.qingjiaolab.com/cve/CVE-2026-131914/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://radar.qingjiaolab.com/cve/CVE-2026-132165/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://radar.qingjiaolab.com/cve/CVE-2026-133968/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://radar.qingjiaolab.com/cve/CVE-2026-134624/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://radar.qingjiaolab.com/cve-kev-radar/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://radar.qingjiaolab.com/fda-recall-radar/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://radar.qingjiaolab.com/earthquake-radar/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
