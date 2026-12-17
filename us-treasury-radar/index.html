@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>US National Debt Today ($40.89T) &amp; Treasury Interest Rates (2026-12-17)</title>
+<meta name="description" content="Official daily US National Debt to the Penny figures and average interest rates on US Treasury Bills, Notes, Bonds, and TIPS synced from Treasury Fiscal Data."/>
+<link rel="canonical" href="https://radar.qingjiaolab.com/us-treasury-radar/"/>
+<meta property="og:title" content="US National Debt Today ($40.89T) &amp; Treasury Interest Rates (2026-12-17)"/>
+<meta property="og:description" content="Official daily US National Debt to the Penny figures and average interest rates on US Treasury Bills, Notes, Bonds, and TIPS synced from Treasury Fiscal Data."/>
+<meta property="og:url" content="https://radar.qingjiaolab.com/us-treasury-radar/"/>
+<meta property="og:type" content="website"/>
+<style>
+:root { --bg:#070b14; --surface:#0f172a; --card:#131d35; --border:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#10b981; --blue:#38bdf8; --amber:#f59e0b; --red:#f43f5e; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+a { color:var(--blue); text-decoration:none; }
+a:hover { text-decoration:underline; }
+.nav { position:sticky; top:0; z-index:40; background:rgba(7,11,20,0.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--border); }
+.nav-inner { max-width:1200px; margin:0 auto; padding:11px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.brand { font-weight:800; font-size:17px; color:#fff; display:flex; align-items:center; gap:7px; }
+.brand span { background:linear-gradient(90deg,#10b981,#38bdf8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+.nav-links { display:flex; gap:10px; flex-wrap:wrap; align-items:center; font-size:13px; font-weight:600; }
+.nav-links a { color:#cbd5e1; padding:5px 8px; border-radius:8px; }
+.nav-links a:hover, .nav-links a.active { background:#1e293b; color:#fff; text-decoration:none; }
+.nav-cta { background:#10b981 !important; color:#042f2e !important; font-weight:700 !important; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 20px 64px; }
+.hero { background:linear-gradient(135deg,#0f172a,#172554); border:1px solid #1e3a8a; border-radius:18px; padding:28px; margin-bottom:20px; }
+.hero h1 { margin:0 0 10px; font-size:29px; line-height:1.22; color:#fff; }
+.hero p { margin:0; color:#cbd5e1; max-width:860px; font-size:15px; }
+.meta-row { display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; font-size:12.5px; color:#94a3b8; }
+.pill { display:inline-block; padding:3px 10px; border-radius:999px; background:#1e293b; color:#e2e8f0; font-weight:600; font-size:12px; }
+.pill-green { background:#064e3b; color:#6ee7b7; }
+.pill-red { background:#4c0519; color:#fda4af; }
+.pill-amber { background:#451a03; color:#fcd34d; }
+.pill-blue { background:#0c4a6e; color:#7dd3fc; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:16px; margin:18px 0; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; display:flex; flex-direction:column; gap:10px; transition:border-color .15s; }
+.card:hover { border-color:#38bdf8; }
+.card h2, .card h3 { margin:0; font-size:18px; color:#fff; }
+.card p { margin:0; font-size:14px; color:#cbd5e1; }
+.stat { font-size:26px; font-weight:800; color:#38bdf8; }
+.search-bar { width:100%; padding:12px 16px; border-radius:12px; border:1px solid #334155; background:#0f172a; color:#fff; font-size:15px; margin:12px 0; }
+.table-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--border); border-radius:14px; }
+table { width:100%; border-collapse:collapse; font-size:13.5px; }
+th, td { padding:11px 13px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
+th { background:#0f172a; color:#94a3b8; font-weight:700; text-transform:uppercase; font-size:11.5px; letter-spacing:0.4px; }
+tr:hover td { background:#182442; }
+.ad-slot { margin:18px 0; min-height:16px; text-align:center; }
+.ad-slot.active { padding:10px; background:#0b1222; border:1px dashed #1e293b; border-radius:12px; }
+.promo-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin-top:28px; padding-top:22px; border-top:1px solid var(--border); }
+.promo { background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:16px; }
+.promo h4 { margin:0 0 6px; color:#fff; font-size:15px; }
+.promo p { margin:0 0 10px; color:#94a3b8; font-size:13px; }
+.btn { display:inline-block; padding:8px 14px; border-radius:8px; background:#2563eb; color:#fff !important; font-weight:600; font-size:13px; text-decoration:none !important; }
+.btn-green { background:#10b981; color:#042f2e !important; }
+.kv { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin:16px 0; }
+.kv-box { background:#0f172a; border:1px solid var(--border); border-radius:12px; padding:14px; }
+.kv-box small { display:block; color:#94a3b8; font-size:12px; margin-bottom:4px; }
+.kv-box strong { font-size:16px; color:#fff; }
+footer { border-top:1px solid var(--border); padding:24px 20px; text-align:center; color:#64748b; font-size:13px; margin-top:40px; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "US National Debt & Treasury Rates Live Radar", "url": "https://radar.qingjiaolab.com/us-treasury-radar/"}</script>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/">⚡ <span>QingJiao Live Radar</span></a>
+    <div class="nav-links">
+      <a href="/" class="">All Radars</a><a href="/cve-kev-radar/" class="">CVEs</a><a href="/fda-recall-radar/" class="">FDA Recalls</a><a href="/earthquake-radar/" class="">Earthquakes</a><a href="/space-weather-radar/" class="">Aurora/Kp</a><a href="/us-treasury-radar/" class="active">US Debt & Rates</a><a href="/regulatory-radar/" class="">Fed Register</a><a href="/clinical-trials-radar/" class="">Trials</a><a href="/govcon-awards-radar/" class="">GovCon</a><a href="/ai-pricing-radar/" class="">AI Pricing</a>
+      <a href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">70+ Tools</a>
+      <a href="https://dev.qingjiaolab.com/" target="_blank" rel="noopener">Dev Calc</a>
+      <a class="nav-cta" href="https://global.qingjiaolab.com" target="_blank" rel="noopener">QingJiao AI Privacy →</a>
+    </div>
+  </div>
+</nav>
+<main class="wrap">
+  <div class="ad-slot" data-slot="top"></div>
+  
+    <section class="hero">
+      <h1>US National Debt Today &amp; Treasury Interest Rates Radar (2026-12-17)</h1>
+      <p>Official daily US Treasury "Debt to the Penny" ledger and monthly average interest rates across US Treasury Bills, Treasury Notes, Treasury Bonds, TIPS, and Floating Rate Notes.</p>
+      <div class="meta-row"><span class="pill pill-amber">Latest Total Public Debt: $40.89T</span><span class="pill">Source: US Treasury Fiscal Data API</span><span class="pill">Synced: 2026-12-17 02:42 UTC</span></div>
+    </section>
+    <div class="ad-slot" data-slot="mid"></div>
+    <h2 style="color:#fff">Daily US National Debt to the Penny (Latest 20 Business Days)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Record Date</th><th>Total Public Debt Outstanding</th><th>Debt Held by the Public</th><th>Intragovernmental Holdings</th></tr></thead><tbody><tr><td><strong>2026-12-15</strong></td><td><strong style='color:#f59e0b'>$40,888,775,757,971.03</strong></td><td>$33,092,294,742,603.44</td><td>$7,796,481,015,367.59</td></tr><tr><td><strong>2026-12-14</strong></td><td><strong style='color:#f59e0b'>$40,813,138,718,473.76</strong></td><td>$33,040,238,871,833.53</td><td>$7,772,899,846,640.23</td></tr><tr><td><strong>2026-12-11</strong></td><td><strong style='color:#f59e0b'>$40,808,018,192,972.59</strong></td><td>$33,041,154,390,218.56</td><td>$7,766,863,802,754.03</td></tr><tr><td><strong>2026-12-10</strong></td><td><strong style='color:#f59e0b'>$40,806,765,587,446.26</strong></td><td>$33,040,958,290,939.96</td><td>$7,765,807,296,506.30</td></tr><tr><td><strong>2026-12-09</strong></td><td><strong style='color:#f59e0b'>$40,789,040,836,956.48</strong></td><td>$33,038,535,206,902.97</td><td>$7,750,505,630,053.51</td></tr><tr><td><strong>2026-12-08</strong></td><td><strong style='color:#f59e0b'>$40,826,500,329,547.18</strong></td><td>$33,040,067,186,826.02</td><td>$7,786,433,142,721.16</td></tr><tr><td><strong>2026-12-07</strong></td><td><strong style='color:#f59e0b'>$40,826,839,250,853.76</strong></td><td>$33,054,156,790,911.22</td><td>$7,772,682,459,942.54</td></tr><tr><td><strong>2026-12-04</strong></td><td><strong style='color:#f59e0b'>$40,807,695,225,550.50</strong></td><td>$33,053,363,393,257.58</td><td>$7,754,331,832,292.92</td></tr><tr><td><strong>2026-12-03</strong></td><td><strong style='color:#f59e0b'>$40,809,295,870,885.48</strong></td><td>$33,066,277,323,014.21</td><td>$7,743,018,547,871.27</td></tr><tr><td><strong>2026-12-02</strong></td><td><strong style='color:#f59e0b'>$40,850,688,793,544.69</strong></td><td>$33,085,512,384,663.94</td><td>$7,765,176,408,880.75</td></tr><tr><td><strong>2026-12-01</strong></td><td><strong style='color:#f59e0b'>$40,849,591,170,710.37</strong></td><td>$33,085,391,759,486.58</td><td>$7,764,199,411,223.79</td></tr><tr><td><strong>2026-11-30</strong></td><td><strong style='color:#f59e0b'>$40,906,043,927,527.08</strong></td><td>$33,083,222,601,776.69</td><td>$7,822,821,325,750.39</td></tr><tr><td><strong>2026-11-27</strong></td><td><strong style='color:#f59e0b'>$40,822,875,319,521.59</strong></td><td>$33,000,473,233,647.08</td><td>$7,822,402,085,874.51</td></tr><tr><td><strong>2026-11-25</strong></td><td><strong style='color:#f59e0b'>$40,770,711,005,867.60</strong></td><td>$32,954,740,552,044.49</td><td>$7,815,970,453,823.11</td></tr><tr><td><strong>2026-11-24</strong></td><td><strong style='color:#f59e0b'>$40,793,305,704,796.70</strong></td><td>$32,953,125,686,852.62</td><td>$7,840,180,017,944.08</td></tr><tr><td><strong>2026-11-23</strong></td><td><strong style='color:#f59e0b'>$40,727,354,329,919.53</strong></td><td>$32,902,453,860,814.01</td><td>$7,824,900,469,105.52</td></tr><tr><td><strong>2026-11-20</strong></td><td><strong style='color:#f59e0b'>$40,710,417,158,680.15</strong></td><td>$32,901,198,701,800.97</td><td>$7,809,218,456,879.18</td></tr><tr><td><strong>2026-11-19</strong></td><td><strong style='color:#f59e0b'>$40,709,780,700,317.02</strong></td><td>$32,901,459,975,089.26</td><td>$7,808,320,725,227.76</td></tr><tr><td><strong>2026-11-18</strong></td><td><strong style='color:#f59e0b'>$40,690,769,638,849.95</strong></td><td>$32,886,805,439,264.87</td><td>$7,803,964,199,585.08</td></tr><tr><td><strong>2026-11-17</strong></td><td><strong style='color:#f59e0b'>$40,714,946,316,573.34</strong></td><td>$32,887,006,494,499.79</td><td>$7,827,939,822,073.55</td></tr></tbody></table></div>
+    <h2 style="margin-top:28px;color:#fff">Average Interest Rates on US Treasury Securities</h2>
+    <div class="table-wrap"><table><thead><tr><th>Month</th><th>Security Type</th><th>Category</th><th>Average Interest Rate</th></tr></thead><tbody><tr><td>2026-11-30</td><td><strong>Treasury Bills</strong></td><td>Marketable</td><td><strong style='color:#10b981'>4.101%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Treasury Notes</strong></td><td>Marketable</td><td><strong style='color:#10b981'>3.451%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Treasury Bonds</strong></td><td>Marketable</td><td><strong style='color:#10b981'>3.495%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Treasury Inflation-Protected Securities (TIPS)</strong></td><td>Marketable</td><td><strong style='color:#10b981'>1.243%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Treasury Floating Rate Notes (FRN)</strong></td><td>Marketable</td><td><strong style='color:#10b981'>4.293%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Federal Financing Bank</strong></td><td>Marketable</td><td><strong style='color:#10b981'>2.383%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Total Marketable</strong></td><td>Marketable</td><td><strong style='color:#10b981'>3.625%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Domestic Series</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>7.577%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Special Purpose Vehicle</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>3.247%</strong></td></tr><tr><td>2026-11-30</td><td><strong>State and Local Government Series</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>3.562%</strong></td></tr><tr><td>2026-11-30</td><td><strong>United States Savings Securities</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>3.205%</strong></td></tr><tr><td>2026-11-30</td><td><strong>United States Savings Inflation Securities</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>4.709%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Government Account Series</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>3.633%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Government Account Series Inflation Securities</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>1.393%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Total Non-marketable</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>3.635%</strong></td></tr><tr><td>2026-11-30</td><td><strong>Total Interest-bearing Debt</strong></td><td>Interest-bearing Debt</td><td><strong style='color:#10b981'>3.627%</strong></td></tr><tr><td>2026-10-31</td><td><strong>Treasury Bills</strong></td><td>Marketable</td><td><strong style='color:#10b981'>4.014%</strong></td></tr><tr><td>2026-10-31</td><td><strong>Treasury Notes</strong></td><td>Marketable</td><td><strong style='color:#10b981'>3.399%</strong></td></tr><tr><td>2026-10-31</td><td><strong>Treasury Bonds</strong></td><td>Marketable</td><td><strong style='color:#10b981'>3.483%</strong></td></tr><tr><td>2026-10-31</td><td><strong>Treasury Inflation-Protected Securities (TIPS)</strong></td><td>Marketable</td><td><strong style='color:#10b981'>1.227%</strong></td></tr><tr><td>2026-10-31</td><td><strong>Treasury Floating Rate Notes (FRN)</strong></td><td>Marketable</td><td><strong style='color:#10b981'>4.170%</strong></td></tr><tr><td>2026-10-31</td><td><strong>Federal Financing Bank</strong></td><td>Marketable</td><td><strong style='color:#10b981'>2.383%</strong></td></tr><tr><td>2026-10-31</td><td><strong>Total Marketable</strong></td><td>Marketable</td><td><strong style='color:#10b981'>3.570%</strong></td></tr><tr><td>2026-10-31</td><td><strong>Domestic Series</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>7.577%</strong></td></tr><tr><td>2026-10-31</td><td><strong>Special Purpose Vehicle</strong></td><td>Non-marketable</td><td><strong style='color:#10b981'>3.140%</strong></td></tr></tbody></table></div>
+    
+  <div class="ad-slot" data-slot="bottom"></div>
+  <section class="promo-strip">
+    <div class="promo">
+      <h4>🤖 Query These Feeds Inside AI Agents (MCP)</h4>
+      <p>Use our 7 zero-proxy Python MCP data servers live on Apify Store from $0.01/event — or self-host the 8-pack source code.</p>
+      <a class="btn" href="https://apify.com/laudable_saddlebag" target="_blank" rel="noopener">Live MCP APIs</a>
+      <a class="btn btn-green" style="margin-left:8px" href="https://www.creem.io/payment/prod_4lMmzYbHGPLGjV5q0ViDla" target="_blank" rel="noopener">8-Pack Source ($49)</a>
+    </div>
+    <div class="promo">
+      <h4>🛠️ 70+ Free Client-Side Online Tools</h4>
+      <p>Convert PDFs, images, JSON, CSV, text &amp; video locally in your browser with zero uploads at tools.qingjiaolab.com.</p>
+      <a class="btn" href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">Open Omni-Tools →</a>
+    </div>
+    <div class="promo">
+      <h4>🔒 Redact Confidential Docs Before Using AI</h4>
+      <p>QingJiao Redact strips PII &amp; secrets locally before sending PDFs/Word/Excel to GPT, Claude or DeepSeek.</p>
+      <a class="btn btn-green" href="https://global.qingjiaolab.com" target="_blank" rel="noopener">Try QingJiao Redact →</a>
+    </div>
+  </section>
+</main>
+<footer>
+  QingJiao Live Radar · Automated daily from official US public APIs (CISA, FDA, USGS, NOAA, US Treasury, Federal Register, ClinicalTrials.gov, USASpending.gov) · Last synced: 2026-12-17 02:42 UTC · <a href="/sitemap.xml">Sitemap</a>
+</footer>
+<script src="/ad-config.js" defer></script>
+<script>
+function filterTable(inputId, tableId) {
+  var q = (document.getElementById(inputId).value || '').toLowerCase();
+  var rows = document.querySelectorAll('#' + tableId + ' tbody tr');
+  rows.forEach(function(tr) {
+    tr.style.display = tr.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>

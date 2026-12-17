@@ -17,36 +17,36 @@ body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
 a { color:var(--blue); text-decoration:none; }
 a:hover { text-decoration:underline; }
 .nav { position:sticky; top:0; z-index:40; background:rgba(7,11,20,0.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--border); }
-.nav-inner { max-width:1180px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
-.brand { font-weight:800; font-size:18px; color:#fff; display:flex; align-items:center; gap:8px; }
+.nav-inner { max-width:1200px; margin:0 auto; padding:11px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.brand { font-weight:800; font-size:17px; color:#fff; display:flex; align-items:center; gap:7px; }
 .brand span { background:linear-gradient(90deg,#10b981,#38bdf8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
-.nav-links { display:flex; gap:14px; flex-wrap:wrap; align-items:center; font-size:13.5px; font-weight:600; }
-.nav-links a { color:#cbd5e1; padding:5px 9px; border-radius:8px; }
+.nav-links { display:flex; gap:10px; flex-wrap:wrap; align-items:center; font-size:13px; font-weight:600; }
+.nav-links a { color:#cbd5e1; padding:5px 8px; border-radius:8px; }
 .nav-links a:hover, .nav-links a.active { background:#1e293b; color:#fff; text-decoration:none; }
 .nav-cta { background:#10b981 !important; color:#042f2e !important; font-weight:700 !important; }
-.wrap { max-width:1180px; margin:0 auto; padding:26px 20px 64px; }
-.hero { background:linear-gradient(135deg,#0f172a,#172554); border:1px solid #1e3a8a; border-radius:18px; padding:30px; margin-bottom:22px; }
-.hero h1 { margin:0 0 10px; font-size:30px; line-height:1.2; color:#fff; }
-.hero p { margin:0; color:#cbd5e1; max-width:820px; font-size:15px; }
-.meta-row { display:flex; gap:12px; flex-wrap:wrap; margin-top:16px; font-size:12.5px; color:#94a3b8; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 20px 64px; }
+.hero { background:linear-gradient(135deg,#0f172a,#172554); border:1px solid #1e3a8a; border-radius:18px; padding:28px; margin-bottom:20px; }
+.hero h1 { margin:0 0 10px; font-size:29px; line-height:1.22; color:#fff; }
+.hero p { margin:0; color:#cbd5e1; max-width:860px; font-size:15px; }
+.meta-row { display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; font-size:12.5px; color:#94a3b8; }
 .pill { display:inline-block; padding:3px 10px; border-radius:999px; background:#1e293b; color:#e2e8f0; font-weight:600; font-size:12px; }
 .pill-green { background:#064e3b; color:#6ee7b7; }
 .pill-red { background:#4c0519; color:#fda4af; }
 .pill-amber { background:#451a03; color:#fcd34d; }
 .pill-blue { background:#0c4a6e; color:#7dd3fc; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:16px; margin:20px 0; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:16px; margin:18px 0; }
 .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; display:flex; flex-direction:column; gap:10px; transition:border-color .15s; }
 .card:hover { border-color:#38bdf8; }
 .card h2, .card h3 { margin:0; font-size:18px; color:#fff; }
 .card p { margin:0; font-size:14px; color:#cbd5e1; }
-.stat { font-size:28px; font-weight:800; color:#38bdf8; }
-.search-bar { width:100%; padding:12px 16px; border-radius:12px; border:1px solid #334155; background:#0f172a; color:#fff; font-size:15px; margin:14px 0; }
+.stat { font-size:26px; font-weight:800; color:#38bdf8; }
+.search-bar { width:100%; padding:12px 16px; border-radius:12px; border:1px solid #334155; background:#0f172a; color:#fff; font-size:15px; margin:12px 0; }
 .table-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--border); border-radius:14px; }
 table { width:100%; border-collapse:collapse; font-size:13.5px; }
 th, td { padding:11px 13px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
-th { background:#0f172a; color:#94a3b8; font-weight:700; text-transform:uppercase; font-size:11.5px; letter-spacing:0.4px; position:sticky; top:0; }
+th { background:#0f172a; color:#94a3b8; font-weight:700; text-transform:uppercase; font-size:11.5px; letter-spacing:0.4px; }
 tr:hover td { background:#182442; }
-.ad-slot { margin:20px 0; min-height:20px; text-align:center; }
+.ad-slot { margin:18px 0; min-height:16px; text-align:center; }
 .ad-slot.active { padding:10px; background:#0b1222; border:1px dashed #1e293b; border-radius:12px; }
 .promo-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin-top:28px; padding-top:22px; border-top:1px solid var(--border); }
 .promo { background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:16px; }
@@ -54,18 +54,22 @@ tr:hover td { background:#182442; }
 .promo p { margin:0 0 10px; color:#94a3b8; font-size:13px; }
 .btn { display:inline-block; padding:8px 14px; border-radius:8px; background:#2563eb; color:#fff !important; font-weight:600; font-size:13px; text-decoration:none !important; }
 .btn-green { background:#10b981; color:#042f2e !important; }
+.kv { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin:16px 0; }
+.kv-box { background:#0f172a; border:1px solid var(--border); border-radius:12px; padding:14px; }
+.kv-box small { display:block; color:#94a3b8; font-size:12px; margin-bottom:4px; }
+.kv-box strong { font-size:16px; color:#fff; }
 footer { border-top:1px solid var(--border); padding:24px 20px; text-align:center; color:#64748b; font-size:13px; margin-top:40px; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "US Federal Register Live Regulatory Radar", "url": "https://radar.qingjiaolab.com/regulatory-radar/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "US Federal Register Live Radar", "url": "https://radar.qingjiaolab.com/regulatory-radar/"}</script>
 </head>
 <body>
 <nav class="nav">
   <div class="nav-inner">
     <a class="brand" href="/">⚡ <span>QingJiao Live Radar</span></a>
     <div class="nav-links">
-      <a href="/" class="">All Radars</a><a href="/cve-kev-radar/" class="">CISA KEV CVEs</a><a href="/fda-recall-radar/" class="">FDA Recalls</a><a href="/regulatory-radar/" class="active">Federal Register</a><a href="/clinical-trials-radar/" class="">Clinical Trials</a><a href="/govcon-awards-radar/" class="">US Federal Awards</a><a href="/ai-pricing-radar/" class="">AI Pricing 2026</a>
-      <a href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">70+ Free Tools</a>
-      <a href="https://dev.qingjiaolab.com/" target="_blank" rel="noopener">Dev Calculators</a>
+      <a href="/" class="">All Radars</a><a href="/cve-kev-radar/" class="">CVEs</a><a href="/fda-recall-radar/" class="">FDA Recalls</a><a href="/earthquake-radar/" class="">Earthquakes</a><a href="/space-weather-radar/" class="">Aurora/Kp</a><a href="/us-treasury-radar/" class="">US Debt & Rates</a><a href="/regulatory-radar/" class="active">Fed Register</a><a href="/clinical-trials-radar/" class="">Trials</a><a href="/govcon-awards-radar/" class="">GovCon</a><a href="/ai-pricing-radar/" class="">AI Pricing</a>
+      <a href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">70+ Tools</a>
+      <a href="https://dev.qingjiaolab.com/" target="_blank" rel="noopener">Dev Calc</a>
       <a class="nav-cta" href="https://global.qingjiaolab.com" target="_blank" rel="noopener">QingJiao AI Privacy →</a>
     </div>
   </div>
@@ -75,8 +79,8 @@ footer { border-top:1px solid var(--border); padding:24px 20px; text-align:cente
   
     <section class="hero">
       <h1>US Federal Register &amp; Regulatory Compliance Radar (2026-12-17)</h1>
-      <p>Live feed of the newest 40 US federal rules, proposed rules, executive actions, and agency notices (SEC, FTC, EPA, HHS, Commerce, Treasury). Filter by agency or compliance topic.</p>
-      <div class="meta-row"><span class="pill pill-blue">Source: FederalRegister.gov Official API</span><span class="pill">Synced: 2026-12-17 02:30 UTC</span></div>
+      <p>Live feed of the newest 40 US federal rules, proposed rules, executive actions, and agency notices (SEC, FTC, EPA, HHS, Commerce, Treasury).</p>
+      <div class="meta-row"><span class="pill pill-blue">Source: FederalRegister.gov Official API</span><span class="pill">Synced: 2026-12-17 02:42 UTC</span></div>
     </section>
     <input id="qReg" class="search-bar" placeholder="Filter by agency (SEC, FDA, EPA, Treasury), rule, tariff, AI..." oninput="filterTable('qReg','tReg')"/>
     <div class="ad-slot" data-slot="mid"></div>
@@ -85,14 +89,14 @@ footer { border-top:1px solid var(--border); padding:24px 20px; text-align:cente
   <div class="ad-slot" data-slot="bottom"></div>
   <section class="promo-strip">
     <div class="promo">
-      <h4>🤖 Need This Data Inside Claude / Cursor / AI Agents?</h4>
-      <p>Call our 7 zero-proxy Python MCP data servers directly on Apify Store from $0.01/event — or own the full 8-pack source code.</p>
+      <h4>🤖 Query These Feeds Inside AI Agents (MCP)</h4>
+      <p>Use our 7 zero-proxy Python MCP data servers live on Apify Store from $0.01/event — or self-host the 8-pack source code.</p>
       <a class="btn" href="https://apify.com/laudable_saddlebag" target="_blank" rel="noopener">Live MCP APIs</a>
       <a class="btn btn-green" style="margin-left:8px" href="https://www.creem.io/payment/prod_4lMmzYbHGPLGjV5q0ViDla" target="_blank" rel="noopener">8-Pack Source ($49)</a>
     </div>
     <div class="promo">
-      <h4>🛠️ 70+ Free Online Dev, PDF, Image &amp; Data Tools</h4>
-      <p>Run client-side JSON, PDF, CSV, image &amp; video utilities directly in your browser with zero file uploads.</p>
+      <h4>🛠️ 70+ Free Client-Side Online Tools</h4>
+      <p>Convert PDFs, images, JSON, CSV, text &amp; video locally in your browser with zero uploads at tools.qingjiaolab.com.</p>
       <a class="btn" href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">Open Omni-Tools →</a>
     </div>
     <div class="promo">
@@ -103,7 +107,7 @@ footer { border-top:1px solid var(--border); padding:24px 20px; text-align:cente
   </section>
 </main>
 <footer>
-  QingJiao Live Radar · Automated daily from official public APIs (CISA, FDA, Federal Register, ClinicalTrials.gov, USASpending.gov) · Last synced: 2026-12-17 02:30 UTC · <a href="/sitemap.xml">Sitemap</a>
+  QingJiao Live Radar · Automated daily from official US public APIs (CISA, FDA, USGS, NOAA, US Treasury, Federal Register, ClinicalTrials.gov, USASpending.gov) · Last synced: 2026-12-17 02:42 UTC · <a href="/sitemap.xml">Sitemap</a>
 </footer>
 <script src="/ad-config.js" defer></script>
 <script>
