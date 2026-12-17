@@ -84,6 +84,7 @@ a:hover { opacity:0.78; }
 .pill {
   display:inline-flex; align-items:center; gap:6px; padding:3px 10px; border-radius:999px;
   border:1px solid var(--border); background:var(--surface); color:var(--muted); font-weight:500; font-size:12px;
+  width:fit-content; align-self:flex-start;
 }
 .pill::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--subtle); display:none; }
 .pill-green { color:#065f46; border-color:#a7f3d0; background:#ecfdf5; }
@@ -117,8 +118,10 @@ th { background:var(--muted-bg); color:var(--muted); font-weight:600; font-size:
 tr:last-child td { border-bottom:none; }
 tbody tr:hover td { background:var(--row-hover); }
 td strong { color:var(--text); font-weight:600; }
-.ad-slot { margin:20px 0; min-height:8px; text-align:center; }
-.ad-slot.active { padding:14px; background:var(--surface); border:1px solid var(--border); border-radius:12px; }
+td:first-child { white-space:nowrap; }
+.ad-slot { margin:20px 0; text-align:center; }
+.ad-slot:empty { display:none; margin:0; }
+.ad-slot.active { margin:16px 0; }
 .promo-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin-top:44px; padding-top:28px; border-top:1px solid var(--border); }
 .promo { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px; display:flex; flex-direction:column; justify-content:space-between; gap:12px; }
 .promo h4 { margin:0; color:var(--text); font-size:14.5px; font-weight:600; letter-spacing:-0.01em; }
@@ -227,7 +230,7 @@ footer { border-top:1px solid var(--border); padding:26px 24px; color:var(--mute
 <footer>
   <div class="foot-inner">
     <span>© 2026 QingJiao Lab · Automated daily from official US public APIs (CISA, FDA, USGS, NOAA, US Treasury, Federal Register, ClinicalTrials.gov, USASpending).</span>
-    <span>Last synced 2026-12-17 03:18 UTC · <a href="/sitemap.xml">Sitemap</a></span>
+    <span>Last synced 2026-12-17 03:20 UTC · <a href="/sitemap.xml">Sitemap</a></span>
   </div>
 </footer>
 <script src="/ad-config.js" defer></script>
