@@ -1,5 +1,7 @@
 [
   "https://radar.qingjiaolab.com/",
+  "https://radar.qingjiaolab.com/cve/CVE-2026-138442/",
+  "https://radar.qingjiaolab.com/cve/CVE-2026-145459/",
   "https://radar.qingjiaolab.com/cve/CVE-2026-152070/",
   "https://radar.qingjiaolab.com/cve/CVE-2026-152079/",
   "https://radar.qingjiaolab.com/cve/CVE-2026-146888/",
@@ -58,8 +60,6 @@
   "https://radar.qingjiaolab.com/cve/CVE-2026-136716/",
   "https://radar.qingjiaolab.com/cve/CVE-2026-103406/",
   "https://radar.qingjiaolab.com/cve/CVE-2026-133469/",
-  "https://radar.qingjiaolab.com/cve/CVE-2025-41450/",
-  "https://radar.qingjiaolab.com/cve/CVE-2023-25914/",
   "https://radar.qingjiaolab.com/cve-kev-radar/",
   "https://radar.qingjiaolab.com/fda-recall-radar/",
   "https://radar.qingjiaolab.com/earthquake-radar/",
